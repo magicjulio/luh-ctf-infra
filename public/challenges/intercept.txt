@@ -1,0 +1,19 @@
+INTERCEPTED TRANSMISSIONS
+=========================
+
+Two messages were encrypted with the same one-time pad.
+The sender reused the key (k) for both. Both plaintexts are the
+same length and are lowercase ASCII text.
+
+We already recovered message 1 in the clear:
+
+  m1 = all clear tonight meet behind the old clocktower!!
+
+ciphertext 1 (hex):
+  c1 = e1a40b2ffe9ca32d37712462ac992ffee5e1230b4f5ed13a720e71d468c3a2ab0379e4cbebe2c3e0ffdb2c57f84f670732af
+
+ciphertext 2 (hex):
+  c2 = f4a0022ffb82af383f333f75e28721f0f8e13e0f59598637650238d37fc3e7f05e6abd93b6f598b8a68a7412a50b314625b6
+
+Goal: recover message 2. It reveals the FRITZ!Box WiFi password.
+Submit it as  luh_ctf{<password>}

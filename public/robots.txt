@@ -1,0 +1,5 @@
+# BreachBoard — please keep these internal paths out of search indexes
+User-agent: *
+Disallow: /admin-internal/
+Disallow: /backups/breachboard_users.sql
+Disallow: /breach-board

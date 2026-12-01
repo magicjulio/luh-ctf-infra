@@ -1,0 +1,87 @@
+[
+  {
+    "id": "crypto-pad",
+    "name": "Reused Pad",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "php-1",
+    "name": "StealMyBitcoin",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "web-recruitment",
+    "name": "Recruitment",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "web-recruitment-alt",
+    "name": "Recruitment",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "chal-1",
+    "name": "Epstine Files",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "chal-2",
+    "name": "stalking the host",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "chal-3",
+    "name": "Reverse Engineering 101",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "chal-4",
+    "name": "Crypto 101",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "web-1",
+    "name": "Web 1: The Archive",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "web-2",
+    "name": "Web 2: The Gate",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "web-3",
+    "name": "Web 3: The Terminal",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "pwn-1",
+    "name": "PWN 1",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "secret",
+    "name": "Name Tag",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "secret-construct",
+    "name": "Just a Construct",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "rev-vault-1",
+    "name": "Vault 1",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "rev-vault-2",
+    "name": "Vault 2: Wartungszugang",
+    "flag": "CTF{replace_me}"
+  },
+  {
+    "id": "crack-breachboard",
+    "name": "BreachBoard",
+    "flag": "CTF{replace_me}"
+  }
+]
