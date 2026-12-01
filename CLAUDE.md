@@ -47,4 +47,4 @@ Copy `.env.local.example` to `.env.local`. Required for full functionality:
 
 ## Note on this being a CTF
 
-This app is itself CTF infrastructure. `public/challenges/` holds challenge artifacts served to players. `challenges.json` contains the real answer flags and is **gitignored** (this repo is public): copy `challenges.example.json` to `challenges.json` and fill in the flags locally. Never hardcode flags in source — server code reads them from `challenges.json`.
+This app is itself CTF infrastructure. `public/challenges/` holds challenge artifacts served to players. `challenges.json` contains the real answer flags and is **gitignored** (this repo is public): copy `challenges.example.json` to `challenges.json` and fill in the flags locally. On Vercel the flags come from the `CHALLENGES_JSON` env var (the whole JSON array as one string); `scripts/write-challenges.mjs` runs as `prebuild`/`predev` and writes `challenges.json` from it. When adding or changing a flag, update `CHALLENGES_JSON` in Vercel too. Never hardcode flags in source — server code reads them from `challenges.json`.
