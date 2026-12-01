@@ -1,5 +1,10 @@
 [
   {
+    "id": "web-snake-sqli",
+    "name": "Snake",
+    "flag": "CTF{replace_me}"
+  },
+  {
     "id": "crypto-pad",
     "name": "Reused Pad",
     "flag": "CTF{replace_me}"
